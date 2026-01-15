@@ -1,0 +1,190 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: clamp(24px, 6vw, 48px);
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.login-card {
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-header h1 {
+  margin: 0;
+  font-size: clamp(28px, 6vw, 36px);
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.1;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+
+.input-field input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: #333333;
+  background: transparent;
+}
+
+.input-icon {
+  width: 20px;
+  height: 20px;
+  color: #777777;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.input-action {
+  border: none;
+  background: transparent;
+  color: #777777;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.input-action svg {
+  width: 18px;
+  height: 18px;
+}
+
+.forgot-link {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  color: #ff4c6b;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.login-button {
+  border: none;
+  background: #ff3b5f;
+  color: #ffffff;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(255, 59, 95, 0.22);
+}
+
+.login-button:active {
+  transform: translateY(1px);
+}
+
+.login-error {
+  margin: 0;
+  color: #d62839;
+  font-size: 13px;
+}
+
+.divider {
+  text-align: center;
+  color: #999999;
+  font-size: 12px;
+  position: relative;
+}
+
+.divider span {
+  padding: 0 8px;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.social-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #f0f0f0;
+  background: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.social-button.google {
+  color: #ea4335;
+  border-color: #f6d4d1;
+}
+
+.social-button.apple {
+  color: #111111;
+  border-color: #e5e5e5;
+}
+
+.social-button.facebook {
+  color: #1877f2;
+  border-color: #d6e4fb;
+}
+
+.signup-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #666666;
+}
+
+.signup-link {
+  border: none;
+  background: transparent;
+  color: #ff3b5f;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    gap: 16px;
+  }
+
+  .input-field {
+    padding: 10px 12px;
+  }
+
+  .social-button {
+    width: 44px;
+    height: 44px;
+  }
+}
