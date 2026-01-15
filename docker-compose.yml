@@ -30,6 +30,7 @@ services:
       MYSQL_PASSWORD: ecommerce_pass
     volumes:
       - mariadb_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
 
 volumes:
   mariadb_data:
